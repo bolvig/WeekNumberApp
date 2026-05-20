@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Ugenummer</string>
+    <string name="widget_description">Viser ugenummer og ugedag</string>
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widgetBackground"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="8dp"
+    android:background="@android:color/holo_green_light">
+
+    <!-- Ugenummer -->
+    <TextView
+        android:id="@+id/widgetWeekNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Uge 48"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#212121"
+        android:gravity="center" />
+
+    <!-- Ugedag -->
+    <TextView
+        android:id="@+id/widgetWeekDay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mandag"
+        android:textSize="18sp"
+        android:textColor="#424242"
+        android:layout_marginTop="4dp"
+        android:gravity="center" />
+
+    <!-- Lige/Ulige uge -->
+    <TextView
+        android:id="@+id/widgetWeekType"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lige uge"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#212121"
+        android:layout_marginTop="8dp"
+        android:gravity="center" />
+
+    <!-- Dato -->
+    <TextView
+        android:id="@+id/widgetDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="25. nov"
+        android:textSize="12sp"
+        android:textColor="#616161"
+        android:layout_marginTop="2dp"
+        android:gravity="center" />
+
+</LinearLayout>
